@@ -1,0 +1,30 @@
+
+# Environment variables and private credentials
+.env
+.env.*
+
+# Allow the example environment file
+!.env.example
+
+# Python virtual environments
+.venv/
+.venv_old/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Build files
+build/
+dist/
+
+# IDE settings
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tempCodeRunnerFile.py
